@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Devichandra TS | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#f8fafc;
+  --card:rgba(255,255,255,0.75);
+  --accent:#2563eb;
+  --text:#0f172a;
+  --muted:#475569;
+  --blur: blur(12px);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+  scroll-behavior:smooth;
+}
+
+body{
+  background:linear-gradient(180deg,#eef2ff,#f8fafc);
+  color:var(--text);
+}
+
+/* Header */
+header{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:40px;
+}
+
+header h1{
+  font-size:3rem;
+  color:var(--accent);
+  animation:float 4s ease-in-out infinite;
+}
+
+header p{
+  color:var(--muted);
+  margin-top:15px;
+}
+
+/* Sections */
+section{
+  padding:60px 8%;
+}
+
+.section-title{
+  font-size:1.9rem;
+  color:var(--accent);
+  margin-bottom:30px;
+}
+
+/* Floating Tiles */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:var(--card);
+  backdrop-filter:var(--blur);
+  border-radius:18px;
+  padding:22px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.1);
+  transform:translateY(40px);
+  opacity:0;
+  transition:0.6s ease;
+}
+
+.card.show{
+  transform:translateY(0);
+  opacity:1;
+}
+
+.card:hover{
+  transform:translateY(-10px) scale(1.03);
+  box-shadow:0 30px 60px rgba(37,99,235,0.25);
+}
+
+.card h3{
+  color:var(--accent);
+  margin-bottom:10px;
+}
+
+.card p{
+  color:var(--muted);
+  font-size:0.95rem;
+}
+
+/* Footer */
+footer{
+  text-align:center;
+  padding:30px;
+  color:var(--muted);
+  font-size:0.9rem;
+}
+
+/* Animations */
+@keyframes float{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-10px);}
+}
+
+/* Responsive */
+@media(max-width:768px){
+  header h1{font-size:2.3rem;}
+  section{padding:50px 6%;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Devichandra T S</h1>
+  <p>AI & Data Science Student | Junior Telecom Data Analyst</p>
+</header>
+
+<section>
+  <h2 class="section-title">About Me</h2>
+  <div class="card">
+    I am an AI and Data Science undergraduate student passionate about Artificial Intelligence,
+    Machine Learning, and data-driven solutions. I actively improve my skills through internships,
+    workshops, and real-world projects.
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Education</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>B.Tech – AI & Data Science</h3>
+      <p>Currently Pursuing</p>
+    </div>
+    <div class="card">
+      <h3>Plus Two – Biology</h3>
+      <p>2021 – 2023</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Experience</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Python Intern</h3>
+      <p>STAR Innovations, Thrissur</p>
+    </div>
+    <div class="card">
+      <h3>Full Stack Intern</h3>
+      <p>ATEES, Thrissur</p>
+    </div>
+    <div class="card">
+      <h3>Workshops</h3>
+      <p>AI & Machine Learning Workshops</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">On-The-Job Training</h2>
+  <div class="card">
+    <h3>ATEES, Thrissur</h3>
+    <p>Hands-on industry exposure and professional development.</p>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Industrial Visits</h2>
+  <div class="grid">
+    <div class="card">UST Global, Trivandrum</div>
+    <div class="card">Cyber Park, Calicut</div>
+    <div class="card">IIT Palakkad</div>
+    <div class="card">ATEES, Thrissur</div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Project</h2>
+  <div class="card">
+    <h3>Fake News Detection Using ML</h3>
+    <p>
+      Designed a fake news detection system using real-world datasets.
+      Implemented ML models such as Logistic Regression, SVM,
+      K-Means, KNN, and Linear Regression.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Skills</h2>
+  <div class="grid">
+    <div class="card">C++</div>
+    <div class="card">Java</div>
+    <div class="card">Python</div>
+    <div class="card">Data Structures</div>
+    <div class="card">Operating Systems</div>
+    <div class="card">Python Libraries</div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Contact</h2>
+  <div class="card">
+    <p>📞 9744815405</p>
+    <p>📧 devichandrats@gmail.com</p>
+  </div>
+</section>
+
+<footer>
+  © 2025 Devichandra T S | Portfolio
+</footer>
+
+<script>
+const cards = document.querySelectorAll('.card');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add('show');
+    }
+  });
+},{threshold:0.2});
+
+cards.forEach(card => observer.observe(card));
+</script>
+
+</body>
+</html>
